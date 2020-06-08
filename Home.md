@@ -1,5 +1,4 @@
-![Alt Text](https://imgur.com/2Zf3xLC)
-
+<a href="https://imgur.com/2Zf3xLC"><img src="https://i.imgur.com/2Zf3xLC.gif" title="source: imgur.com" /></a>
 
 
 This project has solution of following problem statement:
