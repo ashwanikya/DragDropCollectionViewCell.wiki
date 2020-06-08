@@ -1,4 +1,6 @@
-![https://imgur.com/gallery/HM6InPt](https://imgur.com/gallery/HM6InPt)
+![Alt Text](https://imgur.com/gallery/HM6InPt.gif)
+
+
 
 This project has solution of following problem statement:
 
