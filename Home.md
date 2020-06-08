@@ -12,5 +12,4 @@ This project has solution of following problem statement:
 
 Solution:
 
-https://imgur.com/gallery/HM6InPt
 
