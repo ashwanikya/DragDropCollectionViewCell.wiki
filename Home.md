@@ -10,4 +10,7 @@ This project has solution of following problem statement:
 
 4. if item index is 3 than the item insert inTo A on the third position , if you delete the item From A than the item present on Collection View B on the indexing Position (i.e 3 ).
 
+Solution:
+
+![](https://imgur.com/gallery/HM6InPt)
 
