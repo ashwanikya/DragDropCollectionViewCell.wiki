@@ -1,4 +1,4 @@
-![Alt Text](https://imgur.com/gallery/HM6InPt.gif)
+![Alt Text](https://imgur.com/gallery/HM6InPt)
 
 
 
